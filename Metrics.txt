@@ -1,0 +1,30 @@
+Filename					Target	MSE		MAE	R2_Score       Residual SD
+50000_VitalDB_Train_Subset_unfiltered		DBP	69.1091		6.2301	0.5250		8.2612
+VitalDB_CalBased_Test_Subset			DBP	72.4617		6.3474	0.5026		8.4600
+VitalDB_CalBased_Test_Subset_95confidence_DBP	DBP	56.0185		5.7707	0.4804		7.4028
+
+50000_VitalDB_Train_Subset_unfiltered		SBP	156.4652	9.1399	0.5624		12.5080
+VitalDB_CalBased_Test_Subset			SBP	163.2902	9.4097	0.5403		12.7767
+VitalDB_CalBased_Test_Subset_95confidence_SBP	SBP	128.7509	8.5795	0.5138		11.3161
+
+
+Filename					Target	MSE		MAE	R2_Score       Residual SD
+
+VitalDB_CalFree_Test_Subset_95confidence_DBP	DBP	88.8731		7.5378	0.1642		10.2251
+VitalDB_CalFree_Test_Subset			DBP	105.2443	8.1029	0.2536		9.3725
+
+VitalDB_CalBased_Test_Subset			SBP	163.2902	9.4097	0.5403		16.2900
+VitalDB_CalBased_Test_Subset_95confidence_SBP	SBP	128.7509	8.5795	0.5138		14.8970
+
+
+Filename					Target	MSE		MAE	R2_Score       Residual SD
+
+VitalDB_AAMI_Cal_Subset				DBP	109.1128	8.1146	0.2225		10.4385
+VitalDB_AAMI_Cal_Subset_95confidence_DBP	DBP	86.0952		7.4098	0.1619		9.2587
+VitalDB_AAMI_Test_Subset			DBP	257.7085	12.7081	0.2228		14.0482
+VitalDB_AAMI_Test_Subset_95confidence_DBP	DBP	215.0236	11.8507	0.2045		12.6033
+
+VitalDB_AAMI_Cal_Subset				SBP	267.2878	12.8430	0.2458		16.3437
+VitalDB_AAMI_Cal_Subset_95confidence_SBP	SBP	229.9186	12.0069	0.1325		15.1613
+VitalDB_AAMI_Test_Subset			SBP	677.3276	19.6021	0.2894		22.9772
+VitalDB_AAMI_Test_Subset_95confidence_SBP	SBP	559.7960	18.1582	0.2946		20.6477
